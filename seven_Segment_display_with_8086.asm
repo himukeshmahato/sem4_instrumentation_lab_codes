@@ -1,0 +1,111 @@
+DATA SEGMENT                
+PORTA EQU 00H                
+PORTB EQU 02H                
+PORTC EQU 04H               
+PORT_CON EQU 06H   
+DATA ENDS
+
+CODE SEGMENT 
+MOV AX,DATA
+MOV DS,AX
+
+ORG 0000H
+MOV DX,PORT_CON
+MOV AL,10000000B
+OUT DX,AL
+
+START:
+
+MOV AL,0001100B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay0: loop Delay0
+Delay10: loop Delay10
+Delay11: loop Delay11
+Delay12: loop Delay12
+
+MOV AL,00001000B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay1: loop Delay1
+Delay13: loop Delay13
+Delay14: loop Delay14
+Delay15: loop Delay15
+
+
+MOV AL,0001100B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay16: loop Delay16
+Delay17: loop Delay17
+Delay18: loop Delay18
+Delay19: loop Delay19
+
+MOV AL,00001000B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay20: loop Delay20
+Delay21: loop Delay21
+Delay22: loop Delay22
+Delay23: loop Delay23
+
+
+
+MOV AL,10100100B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay2: loop Delay2
+Delay2
+Delay23: loop Delay23
+
+
+MOV AL,10110000B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay3: loop Delay3
+
+MOV AL,10011001B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay4: loop Delay4
+
+MOV AL,10010010B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay5: loop Delay5
+
+MOV AL,10000010B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay6: loop Delay6
+
+MOV AL,11111000B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay7: loop Delay7
+
+MOV AL,10000000B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay8: loop Delay8
+
+MOV AL,10010000B
+MOV DX,PORTA
+OUT DX,AL
+MOV CX,0DF36H
+Delay9: loop Delay9
+
+JMP START 
+CODE ENDS 
+END
